@@ -472800,3 +472800,5 @@ newtons
 cakewalk
 chichewa
 chippewa
+jackknife
+jackknifes
